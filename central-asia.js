@@ -1,0 +1,1 @@
+export default {id:'central-asia',name:'Middle East & Central Asia',x:2600,z:-1050,rx:1850,rz:1450,peak:860,style:'steppe-mountains',biomes:['badlands','alpine','meadow','desert'],spawn:[2600,-1050]};

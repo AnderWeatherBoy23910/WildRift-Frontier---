@@ -1,0 +1,15 @@
+{
+  "name": "wildrift-frontier-final",
+  "version": "3.2.1",
+  "private": true,
+  "type": "module",
+  "description": "WILDRIFT FRONTIER — Render-ready Node server with four-player co-op",
+  "engines": {
+    "node": ">=20 <25"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

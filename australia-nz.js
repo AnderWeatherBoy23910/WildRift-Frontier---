@@ -1,0 +1,1 @@
+export default {id:'australia-nz',name:'Australia & New Zealand',x:8000,z:5050,rx:2100,rz:1180,peak:740,style:'outback-alpine',biomes:['meadow','badlands','wetland','coast','alpine','desert'],spawn:[8000,5050]};

@@ -1,0 +1,1 @@
+export default {id:'south-asia',name:'South Asia',x:4650,z:1050,rx:1750,rz:2100,peak:1060,style:'monsoon-himalaya',biomes:['wetland','hemlock','aspen','meadow','alpine','badlands','tropical'],spawn:[4650,1050]};

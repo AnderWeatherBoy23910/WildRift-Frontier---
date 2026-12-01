@@ -1,0 +1,8 @@
+export class HUD{
+ constructor(){this.el=id=>document.getElementById(id);this.toastEl=this.el('toast');this.toastTimer=null;this.el('gameHUD').classList.remove('hidden');}
+ setBar(id,value){this.el(id).style.width=`${Math.max(0,Math.min(100,value))}%`}
+ update(game){const p=game.player,s=game.survival.values,w=game.world.weather;this.setBar('healthFill',p.health);this.setBar('staminaFill',p.stamina);this.setBar('waterFill',s.thirst);this.setBar('foodFill',s.hunger);this.setBar('warmthFill',s.warmth);this.setBar('restFill',s.rest);const zone=game.world.biomes.at(p.position.x,p.position.z);this.el('regionLabel').textContent=zone.region||'OPEN OCEAN';this.el('biomeLabel').textContent=zone.definition.name;this.el('clockLabel').textContent=`DAY ${game.world.clock.day} · ${game.world.clock.text}`;this.el('weatherLabel').textContent=w.current;this.el('windLabel').textContent=`WIND · ${Math.round(w.windSpeed*3.6)} KM/H`;this.el('temperatureLabel').textContent=`${Math.round(w.temperature)}°C`;this.el('teamStatus').textContent=game.network.room?`ROOM ${game.network.room}`:'SOLO HUNT';this.el('playerCount').textContent=`${game.remotePlayers.players.size+1} / 4`}
+ interaction(text){const e=this.el('interactionPrompt');e.innerHTML=text?`<kbd>E</kbd>${text.replace(/^E\s+/,'')}`:'';e.style.display=text?'block':'none'}
+ toast(text){this.toastEl.textContent=text;this.toastEl.classList.add('show');clearTimeout(this.toastTimer);this.toastTimer=setTimeout(()=>this.toastEl.classList.remove('show'),2100)}
+ get scope(){return this.el('scopeOverlay')}get reticle(){return this.el('reticle')}get ammo(){return this.el('ammoValue')}get weapon(){return this.el('weaponLabel')}
+}

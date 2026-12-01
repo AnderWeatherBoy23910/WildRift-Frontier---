@@ -1,0 +1,1 @@
+export default {id:'arctic',name:'Arctic',x:-1200,z:-6500,rx:3800,rz:1350,peak:550,style:'polar-tundra',biomes:['alpine','pine','coast','tundra'],spawn:[-1200,-6500]};

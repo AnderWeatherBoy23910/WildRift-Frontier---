@@ -1,0 +1,1 @@
+export default {id:'north-america',name:'North America',x:-6100,z:-900,rx:3300,rz:2650,peak:780,style:'north-temperate',biomes:['hemlock','aspen','meadow','wetland','alpine','badlands','pine','coast'],spawn:[-6100,-900]};

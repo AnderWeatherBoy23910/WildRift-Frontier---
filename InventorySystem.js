@@ -1,0 +1,2 @@
+import {ITEMS} from '../data/items.js';
+export class InventorySystem{constructor(save){this.state=save.inventory;this.items=ITEMS}canBuild(id){const cost=ITEMS[id]?.cost||{};return Object.entries(cost).every(([k,v])=>(this.state[k]||0)>=v)}pay(id){if(!this.canBuild(id))return false;for(const [k,v] of Object.entries(ITEMS[id].cost||{}))this.state[k]-=v;return true}add(k,n=1){this.state[k]=(this.state[k]||0)+n}use(k){if(!(this.state[k]>0))return false;this.state[k]--;return true}}

@@ -1,0 +1,1 @@
+export default {id:'africa',name:'Africa',x:1100,z:2450,rx:2450,rz:2750,peak:640,style:'savanna-rift',biomes:['meadow','badlands','aspen','hemlock','wetland','alpine','savanna','tropical','desert'],spawn:[1100,2450]};

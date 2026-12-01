@@ -1,0 +1,1 @@
+export default {id:'europe',name:'Europe',x:-1000,z:-1950,rx:1900,rz:1350,peak:690,style:'old-growth-highlands',biomes:['aspen','hemlock','pine','meadow','wetland','alpine','badlands','coast'],spawn:[-1000,-1950]};

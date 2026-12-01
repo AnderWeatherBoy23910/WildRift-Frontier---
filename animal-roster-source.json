@@ -1,0 +1,3643 @@
+{
+  "title": "Hunting Game Animal Roster",
+  "source": "User-uploaded Hunting_Game_Animal_Roster.pdf",
+  "totalSpecies": 182,
+  "regions": {
+    "North America": 40,
+    "Central & South America": 14,
+    "Europe": 24,
+    "Africa": 54,
+    "Middle East & Central Asia": 12,
+    "South Asia": 12,
+    "East Asia & Russia": 7,
+    "Southeast Asia": 8,
+    "Australia & New Zealand": 8,
+    "Arctic": 3
+  },
+  "species": [
+    {
+      "id": "white_tailed_deer",
+      "name": "White-tailed deer",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;meadow;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mule_deer",
+      "name": "Mule deer",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "alpine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;alpine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "elk",
+      "name": "Elk (wapiti)",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "pine",
+        "alpine"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/787834f9caa2474d9f1814b807c072d7",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;pine;alpine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "moose",
+      "name": "Moose",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "aspen",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;aspen;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "caribou_reindeer",
+      "name": "Caribou / reindeer",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;coast;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "pronghorn",
+      "name": "Pronghorn",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "bighorn_sheep",
+      "name": "Bighorn sheep",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "dalls_sheep",
+      "name": "Dall's sheep",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mountain_goat",
+      "name": "Mountain goat",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "american_bison",
+      "name": "American bison",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/88fbc7cb875444669bd45ac3597bc579",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "muskox",
+      "name": "Muskox",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/de9e92409d0c482fbfd7e33160bf25c9",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;coast;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "javelina",
+      "name": "Javelina",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "boar",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "aoudad",
+      "name": "Aoudad",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "black_bear",
+      "name": "Black bear",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Dangerous game",
+      "family": "bear",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/7c304db470dc4b9f801acf587962f1e5",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "brown_bear_grizzly",
+      "name": "Brown bear / grizzly",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Dangerous game",
+      "family": "bear",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "polar_bear",
+      "name": "Polar bear",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Dangerous game",
+      "family": "bear",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/deeb7f4add9f4c36abaacdb73ce3e553",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;coast;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "american_alligator",
+      "name": "American alligator",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "reptile",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/c38ee45a877049ff898bda9a67ba2ded",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mountain_lion",
+      "name": "Mountain lion (puma)",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "pine",
+        "alpine",
+        "hemlock"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/d9dc5171a1a14674a0313df212d12c87",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;alpine;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "gray_wolf",
+      "name": "Gray wolf",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Predator",
+      "family": "canid",
+      "habitats": [
+        "pine",
+        "alpine",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;alpine;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "wolverine",
+      "name": "Wolverine",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Predator",
+      "family": "mustelid",
+      "habitats": [
+        "pine",
+        "alpine",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;alpine;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "coyote",
+      "name": "Coyote",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Predator",
+      "family": "canid",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "bobcat",
+      "name": "Bobcat",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/9c85527fb0e5497aba1ff707e8c0bb93",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "canada_lynx",
+      "name": "Canada lynx",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "pine",
+        "alpine",
+        "hemlock"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/aff6767399cf4daca1a82b43ccaa1252",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;alpine;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "red_fox",
+      "name": "Red fox",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Predator",
+      "family": "canid",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "raccoon",
+      "name": "Raccoon",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Small game",
+      "family": "small",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "beaver",
+      "name": "Beaver",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Small game",
+      "family": "small",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "wild_turkey",
+      "name": "Wild turkey",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/0a0eb8ed21324450ac79730de3bda95d",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "ruffed_grouse",
+      "name": "Ruffed grouse",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/3e398132955c46ddb375e9cb6e5817e2",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "sage_grouse",
+      "name": "Sage grouse",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/de11e621287842619196e18ea0a155f8",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "bobwhite_quail",
+      "name": "Bobwhite quail",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "gambels_quail",
+      "name": "Gambel's quail",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "willow_ptarmigan",
+      "name": "Willow ptarmigan",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;coast;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mourning_dove",
+      "name": "Mourning dove",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mallard",
+      "name": "Mallard",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/16c14682b3414f34b26bf4d558d40a0f",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "wood_duck",
+      "name": "Wood duck",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/9c1dd66b1a904ee78d0727994efdbeac",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "canada_goose",
+      "name": "Canada goose",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/d32e8f0c49a04dccbfdeb3593649197d",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "snow_goose",
+      "name": "Snow goose",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/d2719a2573c348379310eb27d55e9745",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "snowshoe_hare",
+      "name": "Snowshoe hare",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Small game",
+      "family": "small",
+      "habitats": [
+        "pine",
+        "alpine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;alpine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "eastern_cottontail",
+      "name": "Eastern cottontail",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Big game",
+      "family": "small",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "gray_squirrel",
+      "name": "Gray squirrel",
+      "region": "North America",
+      "regionCode": "NA",
+      "type": "Small game",
+      "family": "small",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "ocellated_turkey",
+      "name": "Ocellated turkey",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "red_brocket_deer",
+      "name": "Red brocket deer",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "white_lipped_peccary",
+      "name": "White-lipped peccary",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Big game",
+      "family": "boar",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "spectacled_bear",
+      "name": "Spectacled bear",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Dangerous game",
+      "family": "bear",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/173ee533616d48b0b3bcb1748bb1e3ba",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "black_caiman",
+      "name": "Black caiman",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Dangerous game",
+      "family": "reptile",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "south_american_tapir",
+      "name": "South American tapir",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "capybara",
+      "name": "Capybara",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Small game",
+      "family": "small",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/56845a31b9ec41f6b4124b9a7ecb64b8",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "lowland_paca",
+      "name": "Lowland paca",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Bird",
+      "family": "small",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "guanaco",
+      "name": "Guanaco",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "greater_rhea",
+      "name": "Greater rhea",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "eared_dove",
+      "name": "Eared dove",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "spotted_tinamou",
+      "name": "Spotted tinamou (perdiz)",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "rosy_billed_pochard",
+      "name": "Rosy-billed pochard",
+      "region": "Central & South America",
+      "regionCode": "CSA",
+      "type": "Big game",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "red_deer",
+      "name": "Red deer",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "roe_deer",
+      "name": "Roe deer",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "fallow_deer",
+      "name": "Fallow deer",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/24c1a21f3f224ab3aba63121cd4b8b35",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "reevess_muntjac",
+      "name": "Reeves's muntjac",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "sika_deer",
+      "name": "Sika deer",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/bc1b3a4d57ec4b39b2af35fefb57df2d",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "water_deer",
+      "name": "Water deer",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "wild_boar_feral_hog",
+      "name": "Wild boar / feral hog",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "boar",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "alpine_chamois",
+      "name": "Alpine chamois",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "pyrenean_chamois",
+      "name": "Pyrenean chamois",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "alpine_ibex",
+      "name": "Alpine ibex",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "spanish_ibex",
+      "name": "Spanish ibex",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mouflon",
+      "name": "Mouflon",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/57571c90517e47cbb4928485990306d2",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "european_bison",
+      "name": "European bison (wisent)",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "eurasian_lynx",
+      "name": "Eurasian lynx",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/aff6767399cf4daca1a82b43ccaa1252",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "golden_jackal",
+      "name": "Golden jackal",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Predator",
+      "family": "canid",
+      "habitats": [
+        "aspen",
+        "meadow",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "aspen",
+      "biomeRestriction": "aspen;meadow;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "capercaillie",
+      "name": "Capercaillie",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Big game",
+      "family": "bird",
+      "habitats": [
+        "aspen",
+        "meadow",
+        "hemlock"
+      ],
+      "modelStatus": "free_CC0_candidate",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/87aeee7a22e2477c9ee5897c138a4156",
+      "license": "CC0",
+      "licenseNote": "No attribution required according to roster",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "aspen",
+      "biomeRestriction": "aspen;meadow;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "black_grouse",
+      "name": "Black grouse",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "meadow",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "common_pheasant",
+      "name": "Common pheasant",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "meadow",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/f6d8887011314469b55f03a5807705db",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "grey_partridge",
+      "name": "Grey partridge",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "meadow",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "red_legged_partridge",
+      "name": "Red-legged partridge",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "meadow",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "eurasian_woodcock",
+      "name": "Eurasian woodcock",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "greylag_goose",
+      "name": "Greylag goose",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "european_hare",
+      "name": "European hare",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Small game",
+      "family": "small",
+      "habitats": [
+        "meadow",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "european_rabbit",
+      "name": "European rabbit",
+      "region": "Europe",
+      "regionCode": "EU",
+      "type": "Small game",
+      "family": "small",
+      "habitats": [
+        "meadow",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "african_elephant",
+      "name": "African elephant",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/b960467b14f34cfc84feeb3361a21f54",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "cape_buffalo",
+      "name": "Cape buffalo",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/d85ea147be1f4eb891d254f6899ff4d6",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "african_lion",
+      "name": "African lion",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "leopard",
+      "name": "Leopard",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "white_rhinoceros",
+      "name": "White rhinoceros",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/609bfa46ec874c659ab497ebe9c17a1c",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "black_rhinoceros",
+      "name": "Black rhinoceros",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/fc5e2adadd16422e99a9ab6274282bed",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "hippopotamus",
+      "name": "Hippopotamus",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/c5c2aefc123241dfa5a77f8a3a345796",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "nile_crocodile",
+      "name": "Nile crocodile",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Dangerous game",
+      "family": "reptile",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "spotted_hyena",
+      "name": "Spotted hyena",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Predator",
+      "family": "canid",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "black_backed_jackal",
+      "name": "Black-backed jackal",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Predator",
+      "family": "canid",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "caracal",
+      "name": "Caracal",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "meadow",
+        "hemlock",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;hemlock;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "cheetah",
+      "name": "Cheetah",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "greater_kudu",
+      "name": "Greater kudu",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/da800801f4b2479e954cde548aa755f2",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "lesser_kudu",
+      "name": "Lesser kudu",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "common_eland",
+      "name": "Common eland",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "giant_eland",
+      "name": "Giant (Lord Derby) eland",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "sable_antelope",
+      "name": "Sable antelope",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Predator",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "roan_antelope",
+      "name": "Roan antelope",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "gemsbok",
+      "name": "Gemsbok (oryx)",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "fringe_eared_oryx",
+      "name": "Fringe-eared oryx",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "waterbuck",
+      "name": "Waterbuck",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "blue_wildebeest",
+      "name": "Blue wildebeest",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "black_wildebeest",
+      "name": "Black wildebeest",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "red_hartebeest",
+      "name": "Red hartebeest",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/9606925248454e26aad740d1486dd2d4",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "tsessebe_topi",
+      "name": "Tsessebe / topi",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "impala",
+      "name": "Impala",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "springbok",
+      "name": "Springbok",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "thomsons_gazelle",
+      "name": "Thomson's gazelle",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "grants_gazelle",
+      "name": "Grant's gazelle",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "gerenuk",
+      "name": "Gerenuk",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "blesbok_bontebok",
+      "name": "Blesbok / bontebok",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "nyala",
+      "name": "Nyala",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "bushbuck",
+      "name": "Bushbuck",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mountain_nyala",
+      "name": "Mountain nyala",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "red_lechwe",
+      "name": "Red lechwe",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "sitatunga",
+      "name": "Sitatunga",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "bongo",
+      "name": "Bongo",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "common_reedbuck",
+      "name": "Common reedbuck",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mountain_reedbuck",
+      "name": "Mountain reedbuck",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "common_duiker",
+      "name": "Common duiker",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "blue_duiker",
+      "name": "Blue duiker",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "steenbok",
+      "name": "Steenbok",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "klipspringer",
+      "name": "Klipspringer",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "dik_dik",
+      "name": "Dik-dik",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "plains_zebra",
+      "name": "Plains (Burchell's) zebra",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/5d6ff2749afc438b9989f91ecb242574",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mountain_zebra",
+      "name": "Mountain zebra",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "giraffe",
+      "name": "Giraffe",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/522c042aad9f4348a74c2985ec3f99f9",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "warthog",
+      "name": "Warthog",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "boar",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "bushpig",
+      "name": "Bushpig",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "giant_forest_hog",
+      "name": "Giant forest hog",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Big game",
+      "family": "boar",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "helmeted_guineafowl",
+      "name": "Helmeted guineafowl",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "meadow",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "francolin",
+      "name": "Francolin",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "meadow",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "egyptian_goose",
+      "name": "Egyptian goose",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "spur_winged_goose",
+      "name": "Spur-winged goose",
+      "region": "Africa",
+      "regionCode": "AF",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "argali",
+      "name": "Argali",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "siberian_ibex",
+      "name": "Siberian ibex",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "markhor",
+      "name": "Markhor",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "urial",
+      "name": "Urial",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "bezoar_ibex",
+      "name": "Bezoar ibex",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "east_caucasian_tur",
+      "name": "East Caucasian tur",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "west_caucasian_tur",
+      "name": "West Caucasian tur",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "siberian_roe_deer",
+      "name": "Siberian roe deer",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "meadow",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;meadow;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "goitered_gazelle",
+      "name": "Goitered gazelle",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "snow_leopard",
+      "name": "Snow leopard",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "chukar_partridge",
+      "name": "Chukar partridge",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "houbara_bustard",
+      "name": "Houbara bustard",
+      "region": "Middle East & Central Asia",
+      "regionCode": "MECA",
+      "type": "Big game",
+      "family": "bird",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Predator",
+      "family": "cat",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "gaur",
+      "name": "Gaur",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "sloth_bear",
+      "name": "Sloth bear",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Dangerous game",
+      "family": "bear",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "mugger_crocodile",
+      "name": "Mugger crocodile",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Dangerous game",
+      "family": "reptile",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "himalayan_tahr",
+      "name": "Himalayan tahr",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "blue_sheep",
+      "name": "Blue sheep (bharal)",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "sambar_deer",
+      "name": "Sambar deer",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "chital",
+      "name": "Chital (axis deer)",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen;wetland",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "barasingha",
+      "name": "Barasingha (swamp deer)",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "blackbuck",
+      "name": "Blackbuck",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "nilgai",
+      "name": "Nilgai",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "meadow",
+      "biomeRestriction": "meadow;badlands",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "red_junglefowl",
+      "name": "Red junglefowl",
+      "region": "South Asia",
+      "regionCode": "SA",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "asian_black_bear",
+      "name": "Asian black bear",
+      "region": "East Asia & Russia",
+      "regionCode": "EAR",
+      "type": "Dangerous game",
+      "family": "bear",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;aspen;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "snow_sheep",
+      "name": "Snow sheep",
+      "region": "East Asia & Russia",
+      "regionCode": "EAR",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "siberian_musk_deer",
+      "name": "Siberian musk deer",
+      "region": "East Asia & Russia",
+      "regionCode": "EAR",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;aspen;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "takin",
+      "name": "Takin",
+      "region": "East Asia & Russia",
+      "regionCode": "EAR",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "region": "East Asia & Russia",
+      "regionCode": "EAR",
+      "type": "Predator",
+      "family": "mustelid",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;aspen;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "hazel_grouse",
+      "name": "Hazel grouse",
+      "region": "East Asia & Russia",
+      "regionCode": "EAR",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;aspen;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "green_pheasant",
+      "name": "Green pheasant",
+      "region": "East Asia & Russia",
+      "regionCode": "EAR",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "pine",
+      "biomeRestriction": "pine;aspen;hemlock",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "banteng",
+      "name": "Banteng",
+      "region": "Southeast Asia",
+      "regionCode": "SEA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "rusa_deer",
+      "name": "Rusa deer",
+      "region": "Southeast Asia",
+      "regionCode": "SEA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "red_muntjac",
+      "name": "Red muntjac",
+      "region": "Southeast Asia",
+      "regionCode": "SEA",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/0fc7aba276064a95b15b257c31b536b8",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "babirusa",
+      "name": "Babirusa",
+      "region": "Southeast Asia",
+      "regionCode": "SEA",
+      "type": "Big game",
+      "family": "boar",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/8bb6d5153a574701940b4b0a2881fb7a",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "bearded_pig",
+      "name": "Bearded pig",
+      "region": "Southeast Asia",
+      "regionCode": "SEA",
+      "type": "Dangerous game",
+      "family": "boar",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "malayan_sun_bear",
+      "name": "Malayan sun bear",
+      "region": "Southeast Asia",
+      "regionCode": "SEA",
+      "type": "Dangerous game",
+      "family": "bear",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "hemlock",
+      "biomeRestriction": "hemlock;wetland;aspen",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "saltwater_crocodile",
+      "name": "Saltwater crocodile",
+      "region": "Southeast Asia",
+      "regionCode": "SEA",
+      "type": "Dangerous game",
+      "family": "reptile",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "reticulated_python",
+      "name": "Reticulated python",
+      "region": "Southeast Asia",
+      "regionCode": "SEA",
+      "type": "Dangerous game",
+      "family": "reptile",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "water_buffalo",
+      "name": "Water buffalo",
+      "region": "Australia & New Zealand",
+      "regionCode": "ANZ",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/52704a4f28eb437694affaed27dec3cb",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "feral_camel",
+      "name": "Feral camel",
+      "region": "Australia & New Zealand",
+      "regionCode": "ANZ",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "feral_goat",
+      "name": "Feral goat",
+      "region": "Australia & New Zealand",
+      "regionCode": "ANZ",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "hog_deer",
+      "name": "Hog deer",
+      "region": "Australia & New Zealand",
+      "regionCode": "ANZ",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "red_kangaroo",
+      "name": "Red kangaroo",
+      "region": "Australia & New Zealand",
+      "regionCode": "ANZ",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "dingo_wild_dog",
+      "name": "Dingo / wild dog",
+      "region": "Australia & New Zealand",
+      "regionCode": "ANZ",
+      "type": "Predator",
+      "family": "canid",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "badlands",
+      "biomeRestriction": "badlands;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "arapawa_ram",
+      "name": "Arapawa ram",
+      "region": "Australia & New Zealand",
+      "regionCode": "ANZ",
+      "type": "Big game",
+      "family": "ungulate",
+      "habitats": [
+        "alpine",
+        "meadow"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;meadow",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "paradise_shelduck",
+      "name": "Paradise shelduck",
+      "region": "Australia & New Zealand",
+      "regionCode": "ANZ",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "modelStatus": "free_CC0_candidate",
+      "commerciallyUsableModel": true,
+      "modelPage": null,
+      "license": "CC0",
+      "licenseNote": "No attribution required according to roster",
+      "primaryBiome": "wetland",
+      "biomeRestriction": "wetland;coast",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "arctic_fox",
+      "name": "Arctic fox",
+      "region": "Arctic",
+      "regionCode": "AR",
+      "type": "Predator",
+      "family": "canid",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;coast;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "arctic_hare",
+      "name": "Arctic hare",
+      "region": "Arctic",
+      "regionCode": "AR",
+      "type": "Small game",
+      "family": "small",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "modelStatus": "free_candidate_attribution_pending",
+      "commerciallyUsableModel": true,
+      "modelPage": "https://sketchfab.com/models/48caf8a64509421b9d8845e8b95bdac1",
+      "license": "CC BY",
+      "licenseNote": "commercial allowed with attribution",
+      "creatorCredit": "Not present in supplied roster; verify on source page before distribution",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;coast;pine",
+      "ecologyVersion": 2
+    },
+    {
+      "id": "rock_ptarmigan",
+      "name": "Rock ptarmigan",
+      "region": "Arctic",
+      "regionCode": "AR",
+      "type": "Bird",
+      "family": "bird",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "modelStatus": "fallback_required",
+      "commerciallyUsableModel": false,
+      "modelPage": null,
+      "license": "not verified",
+      "primaryBiome": "alpine",
+      "biomeRestriction": "alpine;pine",
+      "ecologyVersion": 2
+    }
+  ],
+  "licensingRule": "Only CC0 or verified CC BY assets may ship in a commercial game. CC BY requires creator attribution. Exclude non-commercial, paid, view-only, museum-only, and editorial assets.",
+  "ecologyVersion": 2,
+  "habitatRuleNote": "Each species is assigned a restricted set of reserve biome zones for this game build. Real-world ranges can be broader; this is the playable habitat distribution."
+}

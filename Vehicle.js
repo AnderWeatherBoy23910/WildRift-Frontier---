@@ -1,0 +1,5 @@
+import * as THREE from 'three';
+export class Vehicle{
+ constructor(scene,root,type='pickup',position=new THREE.Vector3()){this.scene=scene;this.root=root;this.type=type;this.group=new THREE.Group();this.group.add(root);this.group.position.copy(position);this.speed=0;this.steering=0;this.seats=2;this.group.userData.vehicle=this;scene.add(this.group);this.group.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}})}
+ updateDrive(dt,input,player){const accel=(input.down('KeyW')?1:0)-(input.down('KeyS')?1:0);this.speed+=accel*dt*8;this.speed*=Math.pow(.985,dt*60);this.speed=Math.max(-5,Math.min(23,this.speed));const steer=(input.down('KeyA')?1:0)-(input.down('KeyD')?1:0);this.steering+=(steer-this.steering)*Math.min(1,dt*4);this.group.rotation.y+=this.steering*this.speed*.018*dt;this.group.position.x+=Math.sin(this.group.rotation.y)*this.speed*dt;this.group.position.z+=Math.cos(this.group.rotation.y)*this.speed*dt;player.position.copy(this.group.position);player.position.y+=1.1;player.yaw=this.group.rotation.y;}
+}

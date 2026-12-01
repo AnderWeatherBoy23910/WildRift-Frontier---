@@ -1,0 +1,1 @@
+export default {id:'south-america',name:'Central & South America',x:-3700,z:3900,rx:1900,rz:2900,peak:1060,style:'tropical-andes',biomes:['hemlock','wetland','aspen','meadow','badlands','coast','tropical'],spawn:[-3700,3900]};

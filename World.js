@@ -1,0 +1,7 @@
+import * as THREE from 'three';import {ContinentSystem} from './ContinentSystem.js';import {Terrain} from './Terrain.js';import {WaterSystem} from './WaterSystem.js';import {BiomeSystem} from './BiomeSystem.js';import {DayNightSystem} from './DayNightSystem.js';import {WeatherSystem} from './WeatherSystem.js';import {VegetationSystem} from './VegetationSystem.js';
+export class World{
+ constructor(scene,seed,modelLibrary){this.scene=scene;this.seed=seed;this.continents=new ContinentSystem(seed);this.biomes=new BiomeSystem(this.continents);this.terrain=new Terrain(scene,this.continents);this.water=new WaterSystem(scene);this.sun=new THREE.DirectionalLight(0xffe5bd,2.2);this.sun.castShadow=true;this.sun.shadow.mapSize.set(2048,2048);this.sun.shadow.camera.left=-260;this.sun.shadow.camera.right=260;this.sun.shadow.camera.top=260;this.sun.shadow.camera.bottom=-260;scene.add(this.sun);this.ambient=new THREE.HemisphereLight(0xd5e5da,0x384536,1.0);scene.add(this.ambient);scene.fog=new THREE.FogExp2(0x81978e,.000045);this.clock=new DayNightSystem(scene,this.sun,this.ambient,7);this.weather=new WeatherSystem(seed);this.vegetation=new VegetationSystem(scene,modelLibrary,this.continents,seed);}
+ update(dt,x=0,z=0){this.clock.update(dt);const sample=this.biomes.at(x,z);this.weather.update(dt,sample,this.clock.hour)}
+ getRegionAt(x,z){return this.continents.sample(x,z)}
+ dispose(){this.vegetation?.dispose();this.terrain?.dispose();this.water?.dispose();this.scene.remove(this.sun,this.ambient);this.scene.fog=null}
+}

@@ -1,0 +1,1 @@
+export class Toast{constructor(el){this.el=el;this.timer=0}show(text,seconds=2.2){this.el.textContent=text;this.el.classList.add('show');clearTimeout(this.timer);this.timer=setTimeout(()=>this.el.classList.remove('show'),seconds*1000)}}

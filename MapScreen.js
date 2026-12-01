@@ -1,0 +1,10 @@
+import {CONTINENTS} from '../data/continents/index.js';
+export class MapScreen{
+ constructor(game,events){this.game=game;this.events=events;this.el=id=>document.getElementById(id);this.canvas=this.el('mapCanvas');this.ctx=this.canvas.getContext('2d');this.canvas.addEventListener('click',e=>this.pin(e));this.drawAtlas();}
+ drawBase(ctx,w,h){ctx.fillStyle='#183e47';ctx.fillRect(0,0,w,h);ctx.strokeStyle='rgba(220,235,215,.08)';for(let x=0;x<w;x+=45){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke()}for(let y=0;y<h;y+=45){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()}}
+ transform(x,z,w,h){return {x:(x+12000)/24000*w,y:(z+12000)/24000*h}}
+ draw(ctx,w,h,player=null){this.drawBase(ctx,w,h);for(const c of CONTINENTS){const p=this.transform(c.x,c.z,w,h),rx=c.rx/24000*w,rz=c.rz/24000*h;ctx.fillStyle='#65734f';ctx.strokeStyle='#a1a77a';ctx.lineWidth=1.3;ctx.beginPath();ctx.ellipse(p.x,p.y,rx,rz,0,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.fillStyle='#e8e8d2';ctx.font=`${Math.max(8,w*.013)}px sans-serif`;ctx.textAlign='center';ctx.fillText(c.name.toUpperCase(),p.x,p.y)}if(player){const p=this.transform(player.x,player.z,w,h);ctx.fillStyle='#f4bb63';ctx.beginPath();ctx.arc(p.x,p.y,5,0,Math.PI*2);ctx.fill();}}
+ drawAtlas(){const c=this.el('atlasCanvas'),ctx=c.getContext('2d');this.draw(ctx,c.width,c.height);this.el('regionLegend').innerHTML=CONTINENTS.map(r=>`<div class="region-item">${r.name}</div>`).join('')}
+ pin(e){const rect=this.canvas.getBoundingClientRect(),x=(e.clientX-rect.left)/rect.width*this.canvas.width,z=(e.clientY-rect.top)/rect.height*this.canvas.height;const wx=x/this.canvas.width*24000-12000,wz=z/this.canvas.height*24000-12000;this.game.save.mapPins.push({x:wx,z:wz});this.game.network.ping(wx,wz);this.el('mapReadout').textContent=`Waypoint set at ${Math.round(wx)}, ${Math.round(wz)}.`;this.draw(this.ctx,this.canvas.width,this.canvas.height,{x:this.game.player.position.x,z:this.game.player.position.z})}
+ open(){this.draw(this.ctx,this.canvas.width,this.canvas.height,{x:this.game.player.position.x,z:this.game.player.position.z});this.el('mapScreen').classList.add('active')}
+}

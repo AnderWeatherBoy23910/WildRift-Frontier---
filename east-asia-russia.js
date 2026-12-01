@@ -1,0 +1,1 @@
+export default {id:'east-asia-russia',name:'East Asia & Russia',x:6650,z:-1800,rx:2850,rz:1950,peak:920,style:'taiga-pacific',biomes:['pine','aspen','hemlock','alpine','coast'],spawn:[6650,-1800]};

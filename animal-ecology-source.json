@@ -1,0 +1,1910 @@
+{
+  "white_tailed_deer": {
+    "name": "White-tailed deer",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "meadow",
+      "wetland"
+    ],
+    "family": "ungulate"
+  },
+  "mule_deer": {
+    "name": "Mule deer",
+    "region": "North America",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "alpine"
+    ],
+    "family": "ungulate"
+  },
+  "elk": {
+    "name": "Elk (wapiti)",
+    "region": "North America",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "pine",
+      "alpine"
+    ],
+    "family": "ungulate"
+  },
+  "moose": {
+    "name": "Moose",
+    "region": "North America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "aspen",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "caribou_reindeer": {
+    "name": "Caribou / reindeer",
+    "region": "North America",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "coast",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "pronghorn": {
+    "name": "Pronghorn",
+    "region": "North America",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "bighorn_sheep": {
+    "name": "Bighorn sheep",
+    "region": "North America",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "dalls_sheep": {
+    "name": "Dall's sheep",
+    "region": "North America",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "mountain_goat": {
+    "name": "Mountain goat",
+    "region": "North America",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "american_bison": {
+    "name": "American bison",
+    "region": "North America",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "muskox": {
+    "name": "Muskox",
+    "region": "North America",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "coast",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "javelina": {
+    "name": "Javelina",
+    "region": "North America",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "boar"
+  },
+  "aoudad": {
+    "name": "Aoudad",
+    "region": "North America",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "black_bear": {
+    "name": "Black bear",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "wetland"
+    ],
+    "family": "bear"
+  },
+  "brown_bear_grizzly": {
+    "name": "Brown bear / grizzly",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "wetland"
+    ],
+    "family": "bear"
+  },
+  "polar_bear": {
+    "name": "Polar bear",
+    "region": "North America",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "coast",
+      "pine"
+    ],
+    "family": "bear"
+  },
+  "american_alligator": {
+    "name": "American alligator",
+    "region": "North America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "reptile"
+  },
+  "mountain_lion": {
+    "name": "Mountain lion (puma)",
+    "region": "North America",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "alpine",
+      "hemlock"
+    ],
+    "family": "cat"
+  },
+  "gray_wolf": {
+    "name": "Gray wolf",
+    "region": "North America",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "alpine",
+      "hemlock"
+    ],
+    "family": "canid"
+  },
+  "wolverine": {
+    "name": "Wolverine",
+    "region": "North America",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "alpine",
+      "hemlock"
+    ],
+    "family": "mustelid"
+  },
+  "coyote": {
+    "name": "Coyote",
+    "region": "North America",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands"
+    ],
+    "family": "canid"
+  },
+  "bobcat": {
+    "name": "Bobcat",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "meadow"
+    ],
+    "family": "cat"
+  },
+  "canada_lynx": {
+    "name": "Canada lynx",
+    "region": "North America",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "alpine",
+      "hemlock"
+    ],
+    "family": "cat"
+  },
+  "red_fox": {
+    "name": "Red fox",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "meadow"
+    ],
+    "family": "canid"
+  },
+  "raccoon": {
+    "name": "Raccoon",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "meadow"
+    ],
+    "family": "small"
+  },
+  "beaver": {
+    "name": "Beaver",
+    "region": "North America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "small"
+  },
+  "wild_turkey": {
+    "name": "Wild turkey",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "ruffed_grouse": {
+    "name": "Ruffed grouse",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "sage_grouse": {
+    "name": "Sage grouse",
+    "region": "North America",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "bobwhite_quail": {
+    "name": "Bobwhite quail",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "gambels_quail": {
+    "name": "Gambel's quail",
+    "region": "North America",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "willow_ptarmigan": {
+    "name": "Willow ptarmigan",
+    "region": "North America",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "coast",
+      "pine"
+    ],
+    "family": "bird"
+  },
+  "mourning_dove": {
+    "name": "Mourning dove",
+    "region": "North America",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "mallard": {
+    "name": "Mallard",
+    "region": "North America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "bird"
+  },
+  "wood_duck": {
+    "name": "Wood duck",
+    "region": "North America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "bird"
+  },
+  "canada_goose": {
+    "name": "Canada goose",
+    "region": "North America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "bird"
+  },
+  "snow_goose": {
+    "name": "Snow goose",
+    "region": "North America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "bird"
+  },
+  "snowshoe_hare": {
+    "name": "Snowshoe hare",
+    "region": "North America",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "alpine"
+    ],
+    "family": "small"
+  },
+  "eastern_cottontail": {
+    "name": "Eastern cottontail",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "meadow"
+    ],
+    "family": "small"
+  },
+  "gray_squirrel": {
+    "name": "Gray squirrel",
+    "region": "North America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "meadow"
+    ],
+    "family": "small"
+  },
+  "ocellated_turkey": {
+    "name": "Ocellated turkey",
+    "region": "Central & South America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "bird"
+  },
+  "red_brocket_deer": {
+    "name": "Red brocket deer",
+    "region": "Central & South America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "white_lipped_peccary": {
+    "name": "White-lipped peccary",
+    "region": "Central & South America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "hemlock"
+    ],
+    "family": "boar"
+  },
+  "jaguar": {
+    "name": "Jaguar",
+    "region": "Central & South America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "cat"
+  },
+  "spectacled_bear": {
+    "name": "Spectacled bear",
+    "region": "Central & South America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "bear"
+  },
+  "black_caiman": {
+    "name": "Black caiman",
+    "region": "Central & South America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "hemlock"
+    ],
+    "family": "reptile"
+  },
+  "south_american_tapir": {
+    "name": "South American tapir",
+    "region": "Central & South America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "hemlock"
+    ],
+    "family": "ungulate"
+  },
+  "capybara": {
+    "name": "Capybara",
+    "region": "Central & South America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "hemlock"
+    ],
+    "family": "small"
+  },
+  "lowland_paca": {
+    "name": "Lowland paca",
+    "region": "Central & South America",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "small"
+  },
+  "guanaco": {
+    "name": "Guanaco",
+    "region": "Central & South America",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "greater_rhea": {
+    "name": "Greater rhea",
+    "region": "Central & South America",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands"
+    ],
+    "family": "bird"
+  },
+  "eared_dove": {
+    "name": "Eared dove",
+    "region": "Central & South America",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands"
+    ],
+    "family": "bird"
+  },
+  "spotted_tinamou": {
+    "name": "Spotted tinamou (perdiz)",
+    "region": "Central & South America",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands"
+    ],
+    "family": "bird"
+  },
+  "rosy_billed_pochard": {
+    "name": "Rosy-billed pochard",
+    "region": "Central & South America",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "hemlock"
+    ],
+    "family": "bird"
+  },
+  "red_deer": {
+    "name": "Red deer",
+    "region": "Europe",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "roe_deer": {
+    "name": "Roe deer",
+    "region": "Europe",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "fallow_deer": {
+    "name": "Fallow deer",
+    "region": "Europe",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "reevess_muntjac": {
+    "name": "Reeves's muntjac",
+    "region": "Europe",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "sika_deer": {
+    "name": "Sika deer",
+    "region": "Europe",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "water_deer": {
+    "name": "Water deer",
+    "region": "Europe",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "ungulate"
+  },
+  "wild_boar_feral_hog": {
+    "name": "Wild boar / feral hog",
+    "region": "Europe",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "pine"
+    ],
+    "family": "boar"
+  },
+  "alpine_chamois": {
+    "name": "Alpine chamois",
+    "region": "Europe",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "pyrenean_chamois": {
+    "name": "Pyrenean chamois",
+    "region": "Europe",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "alpine_ibex": {
+    "name": "Alpine ibex",
+    "region": "Europe",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "spanish_ibex": {
+    "name": "Spanish ibex",
+    "region": "Europe",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "mouflon": {
+    "name": "Mouflon",
+    "region": "Europe",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "european_bison": {
+    "name": "European bison (wisent)",
+    "region": "Europe",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "eurasian_lynx": {
+    "name": "Eurasian lynx",
+    "region": "Europe",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "pine"
+    ],
+    "family": "cat"
+  },
+  "golden_jackal": {
+    "name": "Golden jackal",
+    "region": "Europe",
+    "primaryBiome": "aspen",
+    "habitats": [
+      "aspen",
+      "meadow",
+      "hemlock"
+    ],
+    "family": "canid"
+  },
+  "capercaillie": {
+    "name": "Capercaillie",
+    "region": "Europe",
+    "primaryBiome": "aspen",
+    "habitats": [
+      "aspen",
+      "meadow",
+      "hemlock"
+    ],
+    "family": "bird"
+  },
+  "black_grouse": {
+    "name": "Black grouse",
+    "region": "Europe",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "aspen",
+      "wetland"
+    ],
+    "family": "bird"
+  },
+  "common_pheasant": {
+    "name": "Common pheasant",
+    "region": "Europe",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "aspen",
+      "wetland"
+    ],
+    "family": "bird"
+  },
+  "grey_partridge": {
+    "name": "Grey partridge",
+    "region": "Europe",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "aspen",
+      "wetland"
+    ],
+    "family": "bird"
+  },
+  "red_legged_partridge": {
+    "name": "Red-legged partridge",
+    "region": "Europe",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "aspen",
+      "wetland"
+    ],
+    "family": "bird"
+  },
+  "eurasian_woodcock": {
+    "name": "Eurasian woodcock",
+    "region": "Europe",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "bird"
+  },
+  "greylag_goose": {
+    "name": "Greylag goose",
+    "region": "Europe",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "bird"
+  },
+  "european_hare": {
+    "name": "European hare",
+    "region": "Europe",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "aspen"
+    ],
+    "family": "small"
+  },
+  "european_rabbit": {
+    "name": "European rabbit",
+    "region": "Europe",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "aspen"
+    ],
+    "family": "small"
+  },
+  "african_elephant": {
+    "name": "African elephant",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "cape_buffalo": {
+    "name": "Cape buffalo",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "african_lion": {
+    "name": "African lion",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "cat"
+  },
+  "leopard": {
+    "name": "Leopard",
+    "region": "Africa",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen"
+    ],
+    "family": "cat"
+  },
+  "white_rhinoceros": {
+    "name": "White rhinoceros",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "black_rhinoceros": {
+    "name": "Black rhinoceros",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "hippopotamus": {
+    "name": "Hippopotamus",
+    "region": "Africa",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "nile_crocodile": {
+    "name": "Nile crocodile",
+    "region": "Africa",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "reptile"
+  },
+  "spotted_hyena": {
+    "name": "Spotted hyena",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "canid"
+  },
+  "black_backed_jackal": {
+    "name": "Black-backed jackal",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "canid"
+  },
+  "caracal": {
+    "name": "Caracal",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "hemlock",
+      "badlands"
+    ],
+    "family": "cat"
+  },
+  "cheetah": {
+    "name": "Cheetah",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "cat"
+  },
+  "greater_kudu": {
+    "name": "Greater kudu",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "lesser_kudu": {
+    "name": "Lesser kudu",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "common_eland": {
+    "name": "Common eland",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "giant_eland": {
+    "name": "Giant (Lord Derby) eland",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "sable_antelope": {
+    "name": "Sable antelope",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "roan_antelope": {
+    "name": "Roan antelope",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "gemsbok": {
+    "name": "Gemsbok (oryx)",
+    "region": "Africa",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "fringe_eared_oryx": {
+    "name": "Fringe-eared oryx",
+    "region": "Africa",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "waterbuck": {
+    "name": "Waterbuck",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "blue_wildebeest": {
+    "name": "Blue wildebeest",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "black_wildebeest": {
+    "name": "Black wildebeest",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "red_hartebeest": {
+    "name": "Red hartebeest",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "tsessebe_topi": {
+    "name": "Tsessebe / topi",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "impala": {
+    "name": "Impala",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "springbok": {
+    "name": "Springbok",
+    "region": "Africa",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "thomsons_gazelle": {
+    "name": "Thomson's gazelle",
+    "region": "Africa",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "grants_gazelle": {
+    "name": "Grant's gazelle",
+    "region": "Africa",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "gerenuk": {
+    "name": "Gerenuk",
+    "region": "Africa",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "blesbok_bontebok": {
+    "name": "Blesbok / bontebok",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "nyala": {
+    "name": "Nyala",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "bushbuck": {
+    "name": "Bushbuck",
+    "region": "Africa",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "mountain_nyala": {
+    "name": "Mountain nyala",
+    "region": "Africa",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "hemlock"
+    ],
+    "family": "ungulate"
+  },
+  "red_lechwe": {
+    "name": "Red lechwe",
+    "region": "Africa",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "sitatunga": {
+    "name": "Sitatunga",
+    "region": "Africa",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "bongo": {
+    "name": "Bongo",
+    "region": "Africa",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "common_reedbuck": {
+    "name": "Common reedbuck",
+    "region": "Africa",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "mountain_reedbuck": {
+    "name": "Mountain reedbuck",
+    "region": "Africa",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "common_duiker": {
+    "name": "Common duiker",
+    "region": "Africa",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "blue_duiker": {
+    "name": "Blue duiker",
+    "region": "Africa",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "steenbok": {
+    "name": "Steenbok",
+    "region": "Africa",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "klipspringer": {
+    "name": "Klipspringer",
+    "region": "Africa",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "hemlock"
+    ],
+    "family": "ungulate"
+  },
+  "dik_dik": {
+    "name": "Dik-dik",
+    "region": "Africa",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "plains_zebra": {
+    "name": "Plains (Burchell's) zebra",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "mountain_zebra": {
+    "name": "Mountain zebra",
+    "region": "Africa",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "hemlock"
+    ],
+    "family": "ungulate"
+  },
+  "giraffe": {
+    "name": "Giraffe",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "warthog": {
+    "name": "Warthog",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands",
+      "aspen"
+    ],
+    "family": "boar"
+  },
+  "bushpig": {
+    "name": "Bushpig",
+    "region": "Africa",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "giant_forest_hog": {
+    "name": "Giant forest hog",
+    "region": "Africa",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen"
+    ],
+    "family": "boar"
+  },
+  "helmeted_guineafowl": {
+    "name": "Helmeted guineafowl",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "wetland",
+      "aspen"
+    ],
+    "family": "bird"
+  },
+  "francolin": {
+    "name": "Francolin",
+    "region": "Africa",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "wetland",
+      "aspen"
+    ],
+    "family": "bird"
+  },
+  "egyptian_goose": {
+    "name": "Egyptian goose",
+    "region": "Africa",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "spur_winged_goose": {
+    "name": "Spur-winged goose",
+    "region": "Africa",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "argali": {
+    "name": "Argali",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "siberian_ibex": {
+    "name": "Siberian ibex",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "markhor": {
+    "name": "Markhor",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "urial": {
+    "name": "Urial",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "bezoar_ibex": {
+    "name": "Bezoar ibex",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "east_caucasian_tur": {
+    "name": "East Caucasian tur",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "west_caucasian_tur": {
+    "name": "West Caucasian tur",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "siberian_roe_deer": {
+    "name": "Siberian roe deer",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "meadow",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "goitered_gazelle": {
+    "name": "Goitered gazelle",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "snow_leopard": {
+    "name": "Snow leopard",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "badlands"
+    ],
+    "family": "cat"
+  },
+  "chukar_partridge": {
+    "name": "Chukar partridge",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "houbara_bustard": {
+    "name": "Houbara bustard",
+    "region": "Middle East & Central Asia",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "bird"
+  },
+  "tiger": {
+    "name": "Tiger",
+    "region": "South Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "wetland"
+    ],
+    "family": "cat"
+  },
+  "gaur": {
+    "name": "Gaur",
+    "region": "South Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "wetland"
+    ],
+    "family": "ungulate"
+  },
+  "sloth_bear": {
+    "name": "Sloth bear",
+    "region": "South Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "wetland"
+    ],
+    "family": "bear"
+  },
+  "mugger_crocodile": {
+    "name": "Mugger crocodile",
+    "region": "South Asia",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "reptile"
+  },
+  "himalayan_tahr": {
+    "name": "Himalayan tahr",
+    "region": "South Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "blue_sheep": {
+    "name": "Blue sheep (bharal)",
+    "region": "South Asia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "sambar_deer": {
+    "name": "Sambar deer",
+    "region": "South Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "wetland"
+    ],
+    "family": "ungulate"
+  },
+  "chital": {
+    "name": "Chital (axis deer)",
+    "region": "South Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen",
+      "wetland"
+    ],
+    "family": "ungulate"
+  },
+  "barasingha": {
+    "name": "Barasingha (swamp deer)",
+    "region": "South Asia",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "blackbuck": {
+    "name": "Blackbuck",
+    "region": "South Asia",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "nilgai": {
+    "name": "Nilgai",
+    "region": "South Asia",
+    "primaryBiome": "meadow",
+    "habitats": [
+      "meadow",
+      "badlands"
+    ],
+    "family": "ungulate"
+  },
+  "red_junglefowl": {
+    "name": "Red junglefowl",
+    "region": "South Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "aspen"
+    ],
+    "family": "bird"
+  },
+  "asian_black_bear": {
+    "name": "Asian black bear",
+    "region": "East Asia & Russia",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "aspen",
+      "hemlock"
+    ],
+    "family": "bear"
+  },
+  "snow_sheep": {
+    "name": "Snow sheep",
+    "region": "East Asia & Russia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "siberian_musk_deer": {
+    "name": "Siberian musk deer",
+    "region": "East Asia & Russia",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "aspen",
+      "hemlock"
+    ],
+    "family": "ungulate"
+  },
+  "takin": {
+    "name": "Takin",
+    "region": "East Asia & Russia",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "pine"
+    ],
+    "family": "ungulate"
+  },
+  "sable": {
+    "name": "Sable",
+    "region": "East Asia & Russia",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "aspen",
+      "hemlock"
+    ],
+    "family": "mustelid"
+  },
+  "hazel_grouse": {
+    "name": "Hazel grouse",
+    "region": "East Asia & Russia",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "aspen",
+      "hemlock"
+    ],
+    "family": "bird"
+  },
+  "green_pheasant": {
+    "name": "Green pheasant",
+    "region": "East Asia & Russia",
+    "primaryBiome": "pine",
+    "habitats": [
+      "pine",
+      "aspen",
+      "hemlock"
+    ],
+    "family": "bird"
+  },
+  "banteng": {
+    "name": "Banteng",
+    "region": "Southeast Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "rusa_deer": {
+    "name": "Rusa deer",
+    "region": "Southeast Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "red_muntjac": {
+    "name": "Red muntjac",
+    "region": "Southeast Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "ungulate"
+  },
+  "babirusa": {
+    "name": "Babirusa",
+    "region": "Southeast Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "boar"
+  },
+  "bearded_pig": {
+    "name": "Bearded pig",
+    "region": "Southeast Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "boar"
+  },
+  "malayan_sun_bear": {
+    "name": "Malayan sun bear",
+    "region": "Southeast Asia",
+    "primaryBiome": "hemlock",
+    "habitats": [
+      "hemlock",
+      "wetland",
+      "aspen"
+    ],
+    "family": "bear"
+  },
+  "saltwater_crocodile": {
+    "name": "Saltwater crocodile",
+    "region": "Southeast Asia",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "reptile"
+  },
+  "reticulated_python": {
+    "name": "Reticulated python",
+    "region": "Southeast Asia",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "reptile"
+  },
+  "water_buffalo": {
+    "name": "Water buffalo",
+    "region": "Australia & New Zealand",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "ungulate"
+  },
+  "feral_camel": {
+    "name": "Feral camel",
+    "region": "Australia & New Zealand",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "feral_goat": {
+    "name": "Feral goat",
+    "region": "Australia & New Zealand",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "hog_deer": {
+    "name": "Hog deer",
+    "region": "Australia & New Zealand",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "ungulate"
+  },
+  "red_kangaroo": {
+    "name": "Red kangaroo",
+    "region": "Australia & New Zealand",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "dingo_wild_dog": {
+    "name": "Dingo / wild dog",
+    "region": "Australia & New Zealand",
+    "primaryBiome": "badlands",
+    "habitats": [
+      "badlands",
+      "meadow"
+    ],
+    "family": "canid"
+  },
+  "arapawa_ram": {
+    "name": "Arapawa ram",
+    "region": "Australia & New Zealand",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "meadow"
+    ],
+    "family": "ungulate"
+  },
+  "paradise_shelduck": {
+    "name": "Paradise shelduck",
+    "region": "Australia & New Zealand",
+    "primaryBiome": "wetland",
+    "habitats": [
+      "wetland",
+      "coast"
+    ],
+    "family": "bird"
+  },
+  "arctic_fox": {
+    "name": "Arctic fox",
+    "region": "Arctic",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "coast",
+      "pine"
+    ],
+    "family": "canid"
+  },
+  "arctic_hare": {
+    "name": "Arctic hare",
+    "region": "Arctic",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "coast",
+      "pine"
+    ],
+    "family": "small"
+  },
+  "rock_ptarmigan": {
+    "name": "Rock ptarmigan",
+    "region": "Arctic",
+    "primaryBiome": "alpine",
+    "habitats": [
+      "alpine",
+      "pine"
+    ],
+    "family": "bird"
+  }
+}

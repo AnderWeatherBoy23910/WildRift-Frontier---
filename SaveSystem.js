@@ -1,0 +1,2 @@
+import {saveNow} from '../core/Storage.js';
+export class SaveSystem{constructor(game){this.game=game;this.timer=0}update(dt){this.timer+=dt;if(this.timer>18){this.timer=0;this.save()}}save(){const g=this.game;if(g.network?.room)return;g.save.player={x:g.player.position.x,z:g.player.position.z,yaw:g.player.yaw,health:g.player.health};g.save.survival={...g.survival.values};g.save.placements=[...g.placement.objects.values()].map(o=>o.userData.deployed);saveNow(g.save)}}

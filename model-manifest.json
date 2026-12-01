@@ -1,0 +1,3411 @@
+{
+  "project": "WILDRIFT FRONTIER Final Edition 3.2.0",
+  "generatedAt": "2026-12-01T16:09:38.399Z",
+  "allModelsFree": true,
+  "acceptedLicenses": [
+    "CC0 1.0 Universal",
+    "CC BY 4.0"
+  ],
+  "remoteModelBinariesBundled": false,
+  "requiresInternetForRemoteModels": true,
+  "animalCount": 182,
+  "maleFemaleAnimalSlots": 364,
+  "animalModelCoverage": {
+    "species": 182,
+    "assigned": 182,
+    "exactBothSexes": 57,
+    "exactMale": 58,
+    "exactFemale": 57,
+    "related": 125,
+    "animatedSources": 172,
+    "staticSources": 10,
+    "uniqueSources": 80
+  },
+  "categories": {
+    "playerNpcVariants": 20,
+    "vegetationModels": 23,
+    "vehicleModels": 11,
+    "fieldAndCampProps": 22,
+    "worldProps": 8,
+    "weaponAndOpticModels": 7,
+    "survivalGearModels": 11,
+    "futureAquaticModelSlots": 15
+  },
+  "animalAssignments": {
+    "white_tailed_deer": {
+      "name": "White-tailed deer",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/white-tailed-buck.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/white-tailed-doe.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "white tailed deer",
+      "notes": ""
+    },
+    "mule_deer": {
+      "name": "Mule deer",
+      "region": "North America",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "alpine"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/mule-deer-buck.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/white-tailed-doe.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "mule deer",
+      "notes": "Mule deer buck is exact; female slot uses the closest available doe model."
+    },
+    "elk": {
+      "name": "Elk (wapiti)",
+      "region": "North America",
+      "habitats": [
+        "meadow",
+        "pine",
+        "alpine"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/bull-elk.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/cow-elk.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "elk",
+      "notes": ""
+    },
+    "moose": {
+      "name": "Moose",
+      "region": "North America",
+      "habitats": [
+        "wetland",
+        "aspen",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/bull-moose.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/cow-moose.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "moose",
+      "notes": ""
+    },
+    "caribou_reindeer": {
+      "name": "Caribou / reindeer",
+      "region": "North America",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "male": "https://cdn.3dassets.dev/assets/6058/v1/model.glb",
+      "female": "https://cdn.3dassets.dev/assets/6058/v1/model.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": false,
+      "license": "CC0 1.0 Universal",
+      "provider": "3DAssets.dev",
+      "sourceName": "Caribou bull · 3DAssets.dev Arctic CC0",
+      "notes": "Species-accurate caribou model; no separate cow model in this free pack."
+    },
+    "pronghorn": {
+      "name": "Pronghorn",
+      "region": "North America",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/thomsons-gazelle.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/thomsons-gazelle.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "thomsons gazelle",
+      "notes": "Gazelle silhouette is only a related ungulate fallback, not a pronghorn."
+    },
+    "bighorn_sheep": {
+      "name": "Bighorn sheep",
+      "region": "North America",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "ram",
+      "notes": "Ram model is a close sheep-family match, not an exact wild sheep."
+    },
+    "dalls_sheep": {
+      "name": "Dall's sheep",
+      "region": "North America",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "ram",
+      "notes": "Ram model is a close sheep-family match, not an exact wild sheep."
+    },
+    "mountain_goat": {
+      "name": "Mountain goat",
+      "region": "North America",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Domestic goat model used for wild goat relatives."
+    },
+    "american_bison": {
+      "name": "American bison",
+      "region": "North America",
+      "habitats": [
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/ice-age-animals/steppe-bison.glb",
+      "female": "https://vinish-models.pages.dev/ice-age-animals/steppe-bison.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "steppe bison",
+      "notes": "Related bovid body form, not an extant bison or muskox species mesh."
+    },
+    "muskox": {
+      "name": "Muskox",
+      "region": "North America",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "male": "https://cdn.3dassets.dev/assets/6057/v1/model.glb",
+      "female": "https://cdn.3dassets.dev/assets/6057/v1/model.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": false,
+      "license": "CC0 1.0 Universal",
+      "provider": "3DAssets.dev",
+      "sourceName": "Muskox · 3DAssets.dev Arctic CC0",
+      "notes": "Free CC0 model; source is static unless explicitly marked animated."
+    },
+    "javelina": {
+      "name": "Javelina",
+      "region": "North America",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "warthog",
+      "notes": "Warthog is a related suid fallback, not the named species."
+    },
+    "aoudad": {
+      "name": "Aoudad",
+      "region": "North America",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "ram",
+      "notes": ""
+    },
+    "black_bear": {
+      "name": "Black bear",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/bears/american-black-bear.glb",
+      "female": "https://vinish-models.pages.dev/bears/american-black-bear.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "american black bear",
+      "notes": ""
+    },
+    "brown_bear_grizzly": {
+      "name": "Brown bear / grizzly",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/bears/grizzly-bear.glb",
+      "female": "https://vinish-models.pages.dev/bears/grizzly-bear.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "grizzly bear",
+      "notes": ""
+    },
+    "polar_bear": {
+      "name": "Polar bear",
+      "region": "North America",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/bears/polar-bear.glb",
+      "female": "https://vinish-models.pages.dev/bears/polar-bear.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "polar bear",
+      "notes": ""
+    },
+    "american_alligator": {
+      "name": "American alligator",
+      "region": "North America",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/turtles-and-crocodiles/american-alligator.glb",
+      "female": "https://vinish-models.pages.dev/turtles-and-crocodiles/american-alligator.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": false,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "american alligator",
+      "notes": ""
+    },
+    "mountain_lion": {
+      "name": "Mountain lion (puma)",
+      "region": "North America",
+      "habitats": [
+        "pine",
+        "alpine",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/puma.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/puma.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "puma",
+      "notes": ""
+    },
+    "gray_wolf": {
+      "name": "Gray wolf",
+      "region": "North America",
+      "habitats": [
+        "pine",
+        "alpine",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/wolves-and-foxes/gray-wolf.glb",
+      "female": "https://vinish-models.pages.dev/wolves-and-foxes/gray-wolf.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "gray wolf",
+      "notes": ""
+    },
+    "wolverine": {
+      "name": "Wolverine",
+      "region": "North America",
+      "habitats": [
+        "pine",
+        "alpine",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/wolverine.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/wolverine.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "wolverine",
+      "notes": ""
+    },
+    "coyote": {
+      "name": "Coyote",
+      "region": "North America",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/wolves-and-foxes/coyote.glb",
+      "female": "https://vinish-models.pages.dev/wolves-and-foxes/coyote.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "coyote",
+      "notes": ""
+    },
+    "bobcat": {
+      "name": "Bobcat",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/lynx.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/lynx.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "lynx",
+      "notes": ""
+    },
+    "canada_lynx": {
+      "name": "Canada lynx",
+      "region": "North America",
+      "habitats": [
+        "pine",
+        "alpine",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/lynx.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/lynx.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "lynx",
+      "notes": ""
+    },
+    "red_fox": {
+      "name": "Red fox",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/wolves-and-foxes/red-fox.glb",
+      "female": "https://vinish-models.pages.dev/wolves-and-foxes/red-fox.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red fox",
+      "notes": ""
+    },
+    "raccoon": {
+      "name": "Raccoon",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/red-squirrel.glb",
+      "female": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/red-squirrel.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red squirrel",
+      "notes": "This is only a small-mammal fallback, not a raccoon-shaped mesh."
+    },
+    "beaver": {
+      "name": "Beaver",
+      "region": "North America",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://gobkit.com/freebies/animal008/Beaver.glb",
+      "female": "https://gobkit.com/freebies/animal008/Beaver.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC0 1.0 Universal",
+      "provider": "Gobkit",
+      "sourceName": "Beaver · Gobkit animated CC0",
+      "notes": "Free CC0 model; source is static unless explicitly marked animated."
+    },
+    "wild_turkey": {
+      "name": "Wild turkey",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/crow.glb",
+      "female": "https://vinish-models.pages.dev/birds/crow.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "crow",
+      "notes": "A bird-shaped fallback from the available collection; not a gamebird-accurate mesh."
+    },
+    "ruffed_grouse": {
+      "name": "Ruffed grouse",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "sage_grouse": {
+      "name": "Sage grouse",
+      "region": "North America",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "bobwhite_quail": {
+      "name": "Bobwhite quail",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "gambels_quail": {
+      "name": "Gambel's quail",
+      "region": "North America",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "willow_ptarmigan": {
+      "name": "Willow ptarmigan",
+      "region": "North America",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "mourning_dove": {
+      "name": "Mourning dove",
+      "region": "North America",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "female": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "pigeon",
+      "notes": ""
+    },
+    "mallard": {
+      "name": "Mallard",
+      "region": "North America",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "female": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "mallard duck",
+      "notes": ""
+    },
+    "wood_duck": {
+      "name": "Wood duck",
+      "region": "North America",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "female": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "mallard duck",
+      "notes": ""
+    },
+    "canada_goose": {
+      "name": "Canada goose",
+      "region": "North America",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "female": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "mallard duck",
+      "notes": "Waterfowl stand-in; no matching goose species mesh in the selected bird pack."
+    },
+    "snow_goose": {
+      "name": "Snow goose",
+      "region": "North America",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "female": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "mallard duck",
+      "notes": "Waterfowl stand-in; no matching goose species mesh in the selected bird pack."
+    },
+    "snowshoe_hare": {
+      "name": "Snowshoe hare",
+      "region": "North America",
+      "habitats": [
+        "pine",
+        "alpine"
+      ],
+      "male": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/brown-hare.glb",
+      "female": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/brown-hare.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "brown hare",
+      "notes": "Brown hare model used for related hare species."
+    },
+    "eastern_cottontail": {
+      "name": "Eastern cottontail",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/wild-rabbit.glb",
+      "female": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/wild-rabbit.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "wild rabbit",
+      "notes": ""
+    },
+    "gray_squirrel": {
+      "name": "Gray squirrel",
+      "region": "North America",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/grey-squirrel.glb",
+      "female": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/grey-squirrel.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "grey squirrel",
+      "notes": ""
+    },
+    "ocellated_turkey": {
+      "name": "Ocellated turkey",
+      "region": "Central & South America",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/crow.glb",
+      "female": "https://vinish-models.pages.dev/birds/crow.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "crow",
+      "notes": "A bird-shaped fallback from the available collection; not a gamebird-accurate mesh."
+    },
+    "red_brocket_deer": {
+      "name": "Red brocket deer",
+      "region": "Central & South America",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "white_lipped_peccary": {
+      "name": "White-lipped peccary",
+      "region": "Central & South America",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "warthog",
+      "notes": "Warthog is a related suid fallback, not the named species."
+    },
+    "jaguar": {
+      "name": "Jaguar",
+      "region": "Central & South America",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/jaguar.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/jaguar.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "jaguar",
+      "notes": ""
+    },
+    "spectacled_bear": {
+      "name": "Spectacled bear",
+      "region": "Central & South America",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/bears/spectacled-bear.glb",
+      "female": "https://vinish-models.pages.dev/bears/spectacled-bear.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "spectacled bear",
+      "notes": ""
+    },
+    "black_caiman": {
+      "name": "Black caiman",
+      "region": "Central & South America",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/turtles-and-crocodiles/spectacled-caiman.glb",
+      "female": "https://vinish-models.pages.dev/turtles-and-crocodiles/spectacled-caiman.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": false,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "spectacled caiman",
+      "notes": ""
+    },
+    "south_american_tapir": {
+      "name": "South American tapir",
+      "region": "Central & South America",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/donkey.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/donkey.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "donkey",
+      "notes": "Only a fallback quadruped source; visibly not a tapir."
+    },
+    "capybara": {
+      "name": "Capybara",
+      "region": "Central & South America",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "male": "https://cdn.3dassets.dev/assets/21668/v1/model.glb",
+      "female": "https://cdn.3dassets.dev/assets/21668/v1/model.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": false,
+      "license": "CC0 1.0 Universal",
+      "provider": "3DAssets.dev",
+      "sourceName": "Capybara · 3DAssets.dev Jungle CC0",
+      "notes": "Free CC0 model; source is static unless explicitly marked animated."
+    },
+    "lowland_paca": {
+      "name": "Lowland paca",
+      "region": "Central & South America",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/guinea-pig.glb",
+      "female": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/guinea-pig.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "guinea pig",
+      "notes": "Rodent-family fallback; not exact capybara or paca models."
+    },
+    "guanaco": {
+      "name": "Guanaco",
+      "region": "Central & South America",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/llama.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/llama.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "llama",
+      "notes": ""
+    },
+    "greater_rhea": {
+      "name": "Greater rhea",
+      "region": "Central & South America",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/flamingo.glb",
+      "female": "https://vinish-models.pages.dev/birds/flamingo.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "flamingo",
+      "notes": "Large bird family fallback, not a species-accurate body."
+    },
+    "eared_dove": {
+      "name": "Eared dove",
+      "region": "Central & South America",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "female": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "pigeon",
+      "notes": ""
+    },
+    "spotted_tinamou": {
+      "name": "Spotted tinamou (perdiz)",
+      "region": "Central & South America",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "female": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "pigeon",
+      "notes": ""
+    },
+    "rosy_billed_pochard": {
+      "name": "Rosy-billed pochard",
+      "region": "Central & South America",
+      "habitats": [
+        "wetland",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "female": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "pigeon",
+      "notes": ""
+    },
+    "red_deer": {
+      "name": "Red deer",
+      "region": "Europe",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "The pack has a red deer stag; female slot uses the same species mesh until a hind model is sourced."
+    },
+    "roe_deer": {
+      "name": "Roe deer",
+      "region": "Europe",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/roe-deer-buck.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/roe-deer-buck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "roe deer buck",
+      "notes": "Roe buck source; no doe source in this pack."
+    },
+    "fallow_deer": {
+      "name": "Fallow deer",
+      "region": "Europe",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/fallow-buck.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/fallow-buck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "fallow buck",
+      "notes": "Fallow buck source; no matching doe source in the pack."
+    },
+    "reevess_muntjac": {
+      "name": "Reeves's muntjac",
+      "region": "Europe",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "sika_deer": {
+      "name": "Sika deer",
+      "region": "Europe",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "water_deer": {
+      "name": "Water deer",
+      "region": "Europe",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "wild_boar_feral_hog": {
+      "name": "Wild boar / feral hog",
+      "region": "Europe",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/low-poly-animals/wild-boar.glb",
+      "female": "https://vinish-models.pages.dev/low-poly-animals/wild-boar.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": false,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "wild boar",
+      "notes": "Correct wild-boar silhouette, but this source is low-poly and static."
+    },
+    "alpine_chamois": {
+      "name": "Alpine chamois",
+      "region": "Europe",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "pyrenean_chamois": {
+      "name": "Pyrenean chamois",
+      "region": "Europe",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "alpine_ibex": {
+      "name": "Alpine ibex",
+      "region": "Europe",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "spanish_ibex": {
+      "name": "Spanish ibex",
+      "region": "Europe",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "mouflon": {
+      "name": "Mouflon",
+      "region": "Europe",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://gobkit.com/freebies/animal011/Mouflon.glb",
+      "female": "https://gobkit.com/freebies/animal011/Mouflon.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC0 1.0 Universal",
+      "provider": "Gobkit",
+      "sourceName": "Mouflon · Gobkit animated CC0",
+      "notes": "Free CC0 model; source is static unless explicitly marked animated."
+    },
+    "european_bison": {
+      "name": "European bison (wisent)",
+      "region": "Europe",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/ice-age-animals/steppe-bison.glb",
+      "female": "https://vinish-models.pages.dev/ice-age-animals/steppe-bison.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "steppe bison",
+      "notes": "Related bovid body form, not an extant bison or muskox species mesh."
+    },
+    "eurasian_lynx": {
+      "name": "Eurasian lynx",
+      "region": "Europe",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/lynx.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/lynx.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "lynx",
+      "notes": ""
+    },
+    "golden_jackal": {
+      "name": "Golden jackal",
+      "region": "Europe",
+      "habitats": [
+        "aspen",
+        "meadow",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/wolves-and-foxes/golden-jackal.glb",
+      "female": "https://vinish-models.pages.dev/wolves-and-foxes/golden-jackal.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "golden jackal",
+      "notes": ""
+    },
+    "capercaillie": {
+      "name": "Capercaillie",
+      "region": "Europe",
+      "habitats": [
+        "aspen",
+        "meadow",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "black_grouse": {
+      "name": "Black grouse",
+      "region": "Europe",
+      "habitats": [
+        "meadow",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "common_pheasant": {
+      "name": "Common pheasant",
+      "region": "Europe",
+      "habitats": [
+        "meadow",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/crow.glb",
+      "female": "https://vinish-models.pages.dev/birds/crow.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "crow",
+      "notes": "A bird-shaped fallback from the available collection; not a gamebird-accurate mesh."
+    },
+    "grey_partridge": {
+      "name": "Grey partridge",
+      "region": "Europe",
+      "habitats": [
+        "meadow",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "red_legged_partridge": {
+      "name": "Red-legged partridge",
+      "region": "Europe",
+      "habitats": [
+        "meadow",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "eurasian_woodcock": {
+      "name": "Eurasian woodcock",
+      "region": "Europe",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "female": "https://vinish-models.pages.dev/birds/pigeon.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "pigeon",
+      "notes": ""
+    },
+    "greylag_goose": {
+      "name": "Greylag goose",
+      "region": "Europe",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "female": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "mallard duck",
+      "notes": "Waterfowl stand-in; no matching goose species mesh in the selected bird pack."
+    },
+    "european_hare": {
+      "name": "European hare",
+      "region": "Europe",
+      "habitats": [
+        "meadow",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/brown-hare.glb",
+      "female": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/brown-hare.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "brown hare",
+      "notes": "Brown hare model used for related hare species."
+    },
+    "european_rabbit": {
+      "name": "European rabbit",
+      "region": "Europe",
+      "habitats": [
+        "meadow",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/wild-rabbit.glb",
+      "female": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/wild-rabbit.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "wild rabbit",
+      "notes": ""
+    },
+    "african_elephant": {
+      "name": "African elephant",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/elephants-rhinos-and-hippos/african-bush-elephant.glb",
+      "female": "https://vinish-models.pages.dev/elephants-rhinos-and-hippos/african-bush-elephant.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "african bush elephant",
+      "notes": ""
+    },
+    "cape_buffalo": {
+      "name": "Cape buffalo",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/cape-buffalo.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/cape-buffalo.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "cape buffalo",
+      "notes": ""
+    },
+    "african_lion": {
+      "name": "African lion",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/wildlife/lion.glb",
+      "female": "https://vinish-models.pages.dev/wildlife/lion.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "lion",
+      "notes": ""
+    },
+    "leopard": {
+      "name": "Leopard",
+      "region": "Africa",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/leopard.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/leopard.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "leopard",
+      "notes": ""
+    },
+    "white_rhinoceros": {
+      "name": "White rhinoceros",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/elephants-rhinos-and-hippos/white-rhino.glb",
+      "female": "https://vinish-models.pages.dev/elephants-rhinos-and-hippos/white-rhino.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "white rhino",
+      "notes": ""
+    },
+    "black_rhinoceros": {
+      "name": "Black rhinoceros",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/elephants-rhinos-and-hippos/black-rhino.glb",
+      "female": "https://vinish-models.pages.dev/elephants-rhinos-and-hippos/black-rhino.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "black rhino",
+      "notes": ""
+    },
+    "hippopotamus": {
+      "name": "Hippopotamus",
+      "region": "Africa",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/elephants-rhinos-and-hippos/common-hippo.glb",
+      "female": "https://vinish-models.pages.dev/elephants-rhinos-and-hippos/common-hippo.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "common hippo",
+      "notes": ""
+    },
+    "nile_crocodile": {
+      "name": "Nile crocodile",
+      "region": "Africa",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/turtles-and-crocodiles/nile-crocodile.glb",
+      "female": "https://vinish-models.pages.dev/turtles-and-crocodiles/nile-crocodile.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": false,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "nile crocodile",
+      "notes": ""
+    },
+    "spotted_hyena": {
+      "name": "Spotted hyena",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/spotted-hyena.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/spotted-hyena.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "spotted hyena",
+      "notes": ""
+    },
+    "black_backed_jackal": {
+      "name": "Black-backed jackal",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/wolves-and-foxes/golden-jackal.glb",
+      "female": "https://vinish-models.pages.dev/wolves-and-foxes/golden-jackal.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "golden jackal",
+      "notes": ""
+    },
+    "caracal": {
+      "name": "Caracal",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "hemlock",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/caracal.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/caracal.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "caracal",
+      "notes": ""
+    },
+    "cheetah": {
+      "name": "Cheetah",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/cheetah.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/cheetah.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "cheetah",
+      "notes": ""
+    },
+    "greater_kudu": {
+      "name": "Greater kudu",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": ""
+    },
+    "lesser_kudu": {
+      "name": "Lesser kudu",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "common_eland": {
+      "name": "Common eland",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/common-eland.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/common-eland.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "common eland",
+      "notes": ""
+    },
+    "giant_eland": {
+      "name": "Giant (Lord Derby) eland",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/common-eland.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/common-eland.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "common eland",
+      "notes": ""
+    },
+    "sable_antelope": {
+      "name": "Sable antelope",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/sable-antelope.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/sable-antelope.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "sable antelope",
+      "notes": ""
+    },
+    "roan_antelope": {
+      "name": "Roan antelope",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "gemsbok": {
+      "name": "Gemsbok (oryx)",
+      "region": "Africa",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/gemsbok.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/gemsbok.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "gemsbok",
+      "notes": ""
+    },
+    "fringe_eared_oryx": {
+      "name": "Fringe-eared oryx",
+      "region": "Africa",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "waterbuck": {
+      "name": "Waterbuck",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/waterbuck.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/waterbuck.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "waterbuck",
+      "notes": ""
+    },
+    "blue_wildebeest": {
+      "name": "Blue wildebeest",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/blue-wildebeest.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/blue-wildebeest.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "blue wildebeest",
+      "notes": ""
+    },
+    "black_wildebeest": {
+      "name": "Black wildebeest",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/blue-wildebeest.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/blue-wildebeest.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "blue wildebeest",
+      "notes": ""
+    },
+    "red_hartebeest": {
+      "name": "Red hartebeest",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "tsessebe_topi": {
+      "name": "Tsessebe / topi",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "impala": {
+      "name": "Impala",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/impala-ram.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/impala-ram.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "impala ram",
+      "notes": ""
+    },
+    "springbok": {
+      "name": "Springbok",
+      "region": "Africa",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/springbok.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/springbok.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "springbok",
+      "notes": ""
+    },
+    "thomsons_gazelle": {
+      "name": "Thomson's gazelle",
+      "region": "Africa",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/thomsons-gazelle.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/thomsons-gazelle.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "thomsons gazelle",
+      "notes": ""
+    },
+    "grants_gazelle": {
+      "name": "Grant's gazelle",
+      "region": "Africa",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "gerenuk": {
+      "name": "Gerenuk",
+      "region": "Africa",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "blesbok_bontebok": {
+      "name": "Blesbok / bontebok",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "nyala": {
+      "name": "Nyala",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "bushbuck": {
+      "name": "Bushbuck",
+      "region": "Africa",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "mountain_nyala": {
+      "name": "Mountain nyala",
+      "region": "Africa",
+      "habitats": [
+        "alpine",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "red_lechwe": {
+      "name": "Red lechwe",
+      "region": "Africa",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "sitatunga": {
+      "name": "Sitatunga",
+      "region": "Africa",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "bongo": {
+      "name": "Bongo",
+      "region": "Africa",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "common_reedbuck": {
+      "name": "Common reedbuck",
+      "region": "Africa",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "mountain_reedbuck": {
+      "name": "Mountain reedbuck",
+      "region": "Africa",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "common_duiker": {
+      "name": "Common duiker",
+      "region": "Africa",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "blue_duiker": {
+      "name": "Blue duiker",
+      "region": "Africa",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "steenbok": {
+      "name": "Steenbok",
+      "region": "Africa",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "klipspringer": {
+      "name": "Klipspringer",
+      "region": "Africa",
+      "habitats": [
+        "alpine",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "dik_dik": {
+      "name": "Dik-dik",
+      "region": "Africa",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "plains_zebra": {
+      "name": "Plains (Burchell's) zebra",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/wildlife/zebra.glb",
+      "female": "https://vinish-models.pages.dev/wildlife/zebra.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "zebra",
+      "notes": ""
+    },
+    "mountain_zebra": {
+      "name": "Mountain zebra",
+      "region": "Africa",
+      "habitats": [
+        "alpine",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/wildlife/zebra.glb",
+      "female": "https://vinish-models.pages.dev/wildlife/zebra.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "zebra",
+      "notes": ""
+    },
+    "giraffe": {
+      "name": "Giraffe",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/wildlife/giraffe.glb",
+      "female": "https://vinish-models.pages.dev/wildlife/giraffe.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "giraffe",
+      "notes": ""
+    },
+    "warthog": {
+      "name": "Warthog",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "badlands",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "warthog",
+      "notes": ""
+    },
+    "bushpig": {
+      "name": "Bushpig",
+      "region": "Africa",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "warthog",
+      "notes": "Warthog is a related suid fallback, not the named species."
+    },
+    "giant_forest_hog": {
+      "name": "Giant forest hog",
+      "region": "Africa",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "warthog",
+      "notes": "Warthog is a related suid fallback, not the named species."
+    },
+    "helmeted_guineafowl": {
+      "name": "Helmeted guineafowl",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/crow.glb",
+      "female": "https://vinish-models.pages.dev/birds/crow.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "crow",
+      "notes": "A bird-shaped fallback from the available collection; not a gamebird-accurate mesh."
+    },
+    "francolin": {
+      "name": "Francolin",
+      "region": "Africa",
+      "habitats": [
+        "meadow",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "egyptian_goose": {
+      "name": "Egyptian goose",
+      "region": "Africa",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "female": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "mallard duck",
+      "notes": "Waterfowl stand-in; no matching goose species mesh in the selected bird pack."
+    },
+    "spur_winged_goose": {
+      "name": "Spur-winged goose",
+      "region": "Africa",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "female": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "mallard duck",
+      "notes": "Waterfowl stand-in; no matching goose species mesh in the selected bird pack."
+    },
+    "argali": {
+      "name": "Argali",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "ram",
+      "notes": "Ram model is a close sheep-family match, not an exact wild sheep."
+    },
+    "siberian_ibex": {
+      "name": "Siberian ibex",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "markhor": {
+      "name": "Markhor",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "urial": {
+      "name": "Urial",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "ram",
+      "notes": ""
+    },
+    "bezoar_ibex": {
+      "name": "Bezoar ibex",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "east_caucasian_tur": {
+      "name": "East Caucasian tur",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "west_caucasian_tur": {
+      "name": "West Caucasian tur",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "siberian_roe_deer": {
+      "name": "Siberian roe deer",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "alpine",
+        "meadow",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/roe-deer-buck.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/roe-deer-buck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "roe deer buck",
+      "notes": "Roe buck source; no doe source in this pack."
+    },
+    "goitered_gazelle": {
+      "name": "Goitered gazelle",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "snow_leopard": {
+      "name": "Snow leopard",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "alpine",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/snow-leopard.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/snow-leopard.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "snow leopard",
+      "notes": ""
+    },
+    "chukar_partridge": {
+      "name": "Chukar partridge",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "houbara_bustard": {
+      "name": "Houbara bustard",
+      "region": "Middle East & Central Asia",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/flamingo.glb",
+      "female": "https://vinish-models.pages.dev/birds/flamingo.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "flamingo",
+      "notes": "Large bird family fallback, not a species-accurate body."
+    },
+    "tiger": {
+      "name": "Tiger",
+      "region": "South Asia",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/big-cats/tiger.glb",
+      "female": "https://vinish-models.pages.dev/big-cats/tiger.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "tiger",
+      "notes": ""
+    },
+    "gaur": {
+      "name": "Gaur",
+      "region": "South Asia",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/bull.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/bull.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "bull",
+      "notes": ""
+    },
+    "sloth_bear": {
+      "name": "Sloth bear",
+      "region": "South Asia",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/bears/sun-bear.glb",
+      "female": "https://vinish-models.pages.dev/bears/sun-bear.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "sun bear",
+      "notes": ""
+    },
+    "mugger_crocodile": {
+      "name": "Mugger crocodile",
+      "region": "South Asia",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/turtles-and-crocodiles/nile-crocodile.glb",
+      "female": "https://vinish-models.pages.dev/turtles-and-crocodiles/nile-crocodile.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": false,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "nile crocodile",
+      "notes": ""
+    },
+    "himalayan_tahr": {
+      "name": "Himalayan tahr",
+      "region": "South Asia",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "blue_sheep": {
+      "name": "Blue sheep (bharal)",
+      "region": "South Asia",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "sambar_deer": {
+      "name": "Sambar deer",
+      "region": "South Asia",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "chital": {
+      "name": "Chital (axis deer)",
+      "region": "South Asia",
+      "habitats": [
+        "hemlock",
+        "aspen",
+        "wetland"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "barasingha": {
+      "name": "Barasingha (swamp deer)",
+      "region": "South Asia",
+      "habitats": [
+        "wetland",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "blackbuck": {
+      "name": "Blackbuck",
+      "region": "South Asia",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "nilgai": {
+      "name": "Nilgai",
+      "region": "South Asia",
+      "habitats": [
+        "meadow",
+        "badlands"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/greater-kudu.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "greater kudu",
+      "notes": "Closest available safari antelope model; not exact for this species."
+    },
+    "red_junglefowl": {
+      "name": "Red junglefowl",
+      "region": "South Asia",
+      "habitats": [
+        "hemlock",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/crow.glb",
+      "female": "https://vinish-models.pages.dev/birds/crow.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "crow",
+      "notes": "A bird-shaped fallback from the available collection; not a gamebird-accurate mesh."
+    },
+    "asian_black_bear": {
+      "name": "Asian black bear",
+      "region": "East Asia & Russia",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/bears/asian-black-bear.glb",
+      "female": "https://vinish-models.pages.dev/bears/asian-black-bear.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "asian black bear",
+      "notes": ""
+    },
+    "snow_sheep": {
+      "name": "Snow sheep",
+      "region": "East Asia & Russia",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "ram",
+      "notes": "Ram model is a close sheep-family match, not an exact wild sheep."
+    },
+    "siberian_musk_deer": {
+      "name": "Siberian musk deer",
+      "region": "East Asia & Russia",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "takin": {
+      "name": "Takin",
+      "region": "East Asia & Russia",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Closest available caprine model; exact species models still needed."
+    },
+    "sable": {
+      "name": "Sable",
+      "region": "East Asia & Russia",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/ermine.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/ermine.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "ermine",
+      "notes": "Ermine is a mustelid-family stand-in; not a sable."
+    },
+    "hazel_grouse": {
+      "name": "Hazel grouse",
+      "region": "East Asia & Russia",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    },
+    "green_pheasant": {
+      "name": "Green pheasant",
+      "region": "East Asia & Russia",
+      "habitats": [
+        "pine",
+        "aspen",
+        "hemlock"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/crow.glb",
+      "female": "https://vinish-models.pages.dev/birds/crow.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "crow",
+      "notes": "A bird-shaped fallback from the available collection; not a gamebird-accurate mesh."
+    },
+    "banteng": {
+      "name": "Banteng",
+      "region": "Southeast Asia",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/bull.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/bull.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "bull",
+      "notes": ""
+    },
+    "rusa_deer": {
+      "name": "Rusa deer",
+      "region": "Southeast Asia",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "red_muntjac": {
+      "name": "Red muntjac",
+      "region": "Southeast Asia",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "babirusa": {
+      "name": "Babirusa",
+      "region": "Southeast Asia",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "warthog",
+      "notes": "Warthog is a related suid fallback, not the named species."
+    },
+    "bearded_pig": {
+      "name": "Bearded pig",
+      "region": "Southeast Asia",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "female": "https://vinish-models.pages.dev/safari-animals/warthog.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "warthog",
+      "notes": "Warthog is a related suid fallback, not the named species."
+    },
+    "malayan_sun_bear": {
+      "name": "Malayan sun bear",
+      "region": "Southeast Asia",
+      "habitats": [
+        "hemlock",
+        "wetland",
+        "aspen"
+      ],
+      "male": "https://vinish-models.pages.dev/bears/sun-bear.glb",
+      "female": "https://vinish-models.pages.dev/bears/sun-bear.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "sun bear",
+      "notes": ""
+    },
+    "saltwater_crocodile": {
+      "name": "Saltwater crocodile",
+      "region": "Southeast Asia",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/turtles-and-crocodiles/saltwater-crocodile.glb",
+      "female": "https://vinish-models.pages.dev/turtles-and-crocodiles/saltwater-crocodile.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": false,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "saltwater crocodile",
+      "notes": ""
+    },
+    "reticulated_python": {
+      "name": "Reticulated python",
+      "region": "Southeast Asia",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/lizards-and-reptiles/monitor-lizard.glb",
+      "female": "https://vinish-models.pages.dev/lizards-and-reptiles/monitor-lizard.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": false,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "monitor lizard",
+      "notes": "The available selected pack has lizard meshes, not a reticulated python."
+    },
+    "water_buffalo": {
+      "name": "Water buffalo",
+      "region": "Australia & New Zealand",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/bull.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/bull.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "bull",
+      "notes": ""
+    },
+    "feral_camel": {
+      "name": "Feral camel",
+      "region": "Australia & New Zealand",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/wildlife/camel.glb",
+      "female": "https://vinish-models.pages.dev/wildlife/camel.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "camel",
+      "notes": ""
+    },
+    "feral_goat": {
+      "name": "Feral goat",
+      "region": "Australia & New Zealand",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/goat.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "goat",
+      "notes": "Domestic goat model used for wild goat relatives."
+    },
+    "hog_deer": {
+      "name": "Hog deer",
+      "region": "Australia & New Zealand",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "female": "https://vinish-models.pages.dev/deer-elk-and-moose/red-deer-stag.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red deer stag",
+      "notes": "Closest available deer-family model; not a species-accurate mesh."
+    },
+    "red_kangaroo": {
+      "name": "Red kangaroo",
+      "region": "Australia & New Zealand",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/australian-animals/red-kangaroo.glb",
+      "female": "https://vinish-models.pages.dev/australian-animals/red-kangaroo.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "red kangaroo",
+      "notes": ""
+    },
+    "dingo_wild_dog": {
+      "name": "Dingo / wild dog",
+      "region": "Australia & New Zealand",
+      "habitats": [
+        "badlands",
+        "meadow"
+      ],
+      "male": "https://gobkit.com/freebies/animal007/Dingo.glb",
+      "female": "https://gobkit.com/freebies/animal007/Dingo.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC0 1.0 Universal",
+      "provider": "Gobkit",
+      "sourceName": "Dingo · Gobkit animated CC0",
+      "notes": "Free CC0 model; source is static unless explicitly marked animated."
+    },
+    "arapawa_ram": {
+      "name": "Arapawa ram",
+      "region": "Australia & New Zealand",
+      "habitats": [
+        "alpine",
+        "meadow"
+      ],
+      "male": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "female": "https://vinish-models.pages.dev/farm-animals/ram.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "ram",
+      "notes": "Ram model is a close sheep-family match, not an exact wild sheep."
+    },
+    "paradise_shelduck": {
+      "name": "Paradise shelduck",
+      "region": "Australia & New Zealand",
+      "habitats": [
+        "wetland",
+        "coast"
+      ],
+      "male": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "female": "https://vinish-models.pages.dev/birds/mallard-duck.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "mallard duck",
+      "notes": "Waterfowl stand-in; no matching goose species mesh in the selected bird pack."
+    },
+    "arctic_fox": {
+      "name": "Arctic fox",
+      "region": "Arctic",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/wolves-and-foxes/arctic-fox.glb",
+      "female": "https://vinish-models.pages.dev/wolves-and-foxes/arctic-fox.glb",
+      "accuracy": "species-specific",
+      "maleAccuracy": "species-specific",
+      "femaleAccuracy": "species-specific",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "arctic fox",
+      "notes": ""
+    },
+    "arctic_hare": {
+      "name": "Arctic hare",
+      "region": "Arctic",
+      "habitats": [
+        "alpine",
+        "coast",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/brown-hare.glb",
+      "female": "https://vinish-models.pages.dev/rabbits-mice-and-squirrels/brown-hare.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "brown hare",
+      "notes": "Brown hare model used for related hare species."
+    },
+    "rock_ptarmigan": {
+      "name": "Rock ptarmigan",
+      "region": "Arctic",
+      "habitats": [
+        "alpine",
+        "pine"
+      ],
+      "male": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "female": "https://vinish-models.pages.dev/arctic-animals/rock-ptarmigan.glb",
+      "accuracy": "family-match",
+      "maleAccuracy": "family-match",
+      "femaleAccuracy": "family-match",
+      "animated": true,
+      "license": "CC BY 4.0 (verify pack attribution)",
+      "provider": "Vinish model packs",
+      "sourceName": "rock ptarmigan",
+      "notes": "Ptarmigan mesh used for related upland gamebird entries."
+    }
+  },
+  "runtimeExactModelDiscovery": {
+    "enabled": true,
+    "providers": [
+      "3DAssets.dev",
+      "Gobkit"
+    ],
+    "licenseRequired": "CC0 1.0 Universal",
+    "requiresExactSpeciesNameMatch": true,
+    "searchesOnSpawnForRelatedOrFailedSource": true,
+    "guaranteedFullRosterCoverage": false
+  }
+}

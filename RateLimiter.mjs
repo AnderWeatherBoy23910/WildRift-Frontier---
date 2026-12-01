@@ -1,0 +1,1 @@
+export class RateLimiter{constructor(){this.map=new Map()}allow(id,max,windowMs){const now=Date.now(),v=this.map.get(id)||[];const next=v.filter(t=>now-t<windowMs);if(next.length>=max){this.map.set(id,next);return false}next.push(now);this.map.set(id,next);return true}}
