@@ -4,9 +4,6 @@ on:
   push:
     branches:
       - riftbreak-remastered
-    paths:
-      - "riftbreak-remastered/index.html"
-      - ".github/workflows/riftbreak-syntax.yml"
   workflow_dispatch:
 
 jobs:
