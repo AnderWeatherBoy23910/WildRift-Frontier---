@@ -1,4 +1,4 @@
-name: RIFTBREAK source syntax check
+name: RIFTBREAK source syntax and asset checks
 
 on:
   push:
@@ -28,3 +28,31 @@ jobs:
           NODE
       - name: Check JavaScript syntax
         run: node --check /tmp/riftbreak-remastered.mjs
+      - name: Probe remote GLB assets and CORS headers
+        run: |
+          node --input-type=module <<'NODE'
+          const urls = [
+            'https://tevy.dev/models/astronaut/v1/lod0.glb',
+            'https://tevy.dev/models/roe-deer/v1/lod0.glb',
+            'https://tevy.dev/models/dirt-bike/v1/lod0.glb',
+            'https://tevy.dev/models/european-beech/v1/lod2.glb',
+            'https://tevy.dev/models/military-guard-tower/v1/lod1.glb',
+            'https://tevy.dev/models/tracked-infantry-fighting-vehicle/v1/lod1.glb',
+            'https://tevy.dev/models/sentry-turret/v1/lod2.glb',
+            'https://huggingface.co/datasets/codepawl/quaternius-glb/resolve/main/engine/animatedalien__Alien_Helmet/animatedalien__Alien_Helmet.glb'
+          ];
+          let failed = 0;
+          for (const url of urls) {
+            try {
+              const response = await fetch(url, { headers: { Range: 'bytes=0-1' }, redirect: 'follow' });
+              const cors = response.headers.get('access-control-allow-origin') || 'NOT ADVERTISED';
+              console.log(response.status, cors, url);
+              if (!response.ok) failed++;
+              await response.body?.cancel();
+            } catch (error) {
+              console.log('FETCH FAILED', String(error), url);
+              failed++;
+            }
+          }
+          if (failed) process.exitCode = 1;
+          NODE
