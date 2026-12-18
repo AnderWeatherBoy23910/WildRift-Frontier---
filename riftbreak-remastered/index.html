@@ -76,7 +76,6 @@ const URLS={
  house:BASE+'buildings__House1/buildings__House1.glb',
  loot:BASE+'cyberpunkgamekit__Lootbox/cyberpunkgamekit__Lootbox.glb',
  health:BASE+'cyberpunkgamekit__Pickup_Health/cyberpunkgamekit__Pickup_Health.glb',
- tree:BASE+'cutemonsters__Tree/cutemonsters__Tree.glb',
  forestTree:'https://tevy.dev/models/european-beech/v1/lod2.glb',
  guardTower:'https://tevy.dev/models/military-guard-tower/v1/lod1.glb',
  ifv:'https://tevy.dev/models/tracked-infantry-fighting-vehicle/v1/lod1.glb',
@@ -190,8 +189,8 @@ function setupCharacters(){
   for(let i=0;i<5;i++){const p=V(rnd(-54,-25),0,rnd(-72,-40));p.y=terrainY(p.x,p.z);const d=addAnimated('deer',1.65,p,/Idle/i,animals);if(d){d.group.userData={kind:'deer',alive:true,hp:1,rare:i===0,phase:rnd(0,8)};if(i===0){const ring=new THREE.Mesh(new THREE.TorusGeometry(1.2,.08,8,20),M.gold);ring.rotation.x=Math.PI/2;ring.position.y=2;d.group.add(ring);}}}
   // Alien patrol units that attack the outpost.
   for(let i=0;i<7;i++){const p=V(rnd(8,47),0,rnd(-12,24));p.y=terrainY(p.x,p.z);const a=addAnimated('alien',2.2,p,/Idle/i,enemies);if(a){a.group.userData={alive:true,hp:3,attack:rnd(.8,2),phase:rnd(0,8),boss:false};}}
-  // Three animated living-tree creatures in the treeline act as hidden mini-bosses.
-  for(let i=0;i<3;i++){const p=V(rnd(-95,-64),0,rnd(-22,45));p.y=terrainY(p.x,p.z);const a=addAnimated('tree',2.7,p,/Idle/i,enemies);if(a){a.group.userData={alive:true,hp:4,attack:1.8,phase:i,boss:false,root:false};}}
+  // Three larger alien brutes patrol the outer treeline as heavier mini-boss units.
+  for(let i=0;i<3;i++){const p=V(rnd(-95,-64),0,rnd(-22,45));p.y=terrainY(p.x,p.z);const a=addAnimated('alien',2.7,p,/Idle/i,enemies);if(a){a.group.userData={alive:true,hp:4,attack:1.8,phase:i,boss:false,root:false};}}
 }
 function setupWeapons(){if(!assets.gun)return;const root=SkeletonUtils.clone(assets.gun.scene);const b=new THREE.Box3().setFromObject(root),sz=b.getSize(new THREE.Vector3()),scale=.62/(Math.max(sz.x,sz.y,sz.z)||1);root.scale.setScalar(scale);root.position.set(-b.max.x*scale,-b.max.y*scale,-b.max.z*scale);rifle=new THREE.Group();rifle.add(root);rifle.position.set(.29,-.26,-.48);rifle.rotation.set(.03,Math.PI,0);camera.add(rifle);}
 function setupBike(){if(!assets.bike)return;const root=SkeletonUtils.clone(assets.bike.scene);const b=new THREE.Box3().setFromObject(root),sz=b.getSize(new THREE.Vector3());const s=2.2/(Math.max(sz.x,sz.z)||1);root.scale.setScalar(s);const b2=new THREE.Box3().setFromObject(root),center=b2.getCenter(new THREE.Vector3());root.position.set(-center.x,-b2.min.y,-center.z);bikeModel=new THREE.Group();bikeModel.add(root);bikeModel.position.set(-2,terrainY(-2,16),16);bikeModel.rotation.y=Math.PI/2;world.add(bikeModel);bikeModel.userData={speed:0,yaw:Math.PI/2,vy:0,onGround:true};}
