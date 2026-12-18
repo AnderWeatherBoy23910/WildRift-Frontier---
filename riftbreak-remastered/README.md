@@ -1,25 +1,27 @@
 # RIFTBREAK: WILD FRONTIER — Remastered
 
-A third-person / first-person 3D browser action expedition that combines:
-- Trackable wildlife and a rare mutated deer
-- A real dirt-bike GLB on a long collapsing hexagon stunt bridge
-- A hidden microscopic relic buried in a scrap field
-- A procedurally generated research-facility maze with a stalker and data fragments
-- Animated alien patrols and a large Rift Titan boss
-- Rescue missions, outpost relays, squad rooms and a live player-position feed
+A 3D action-exploration prototype with real, rigged CC0 models and active combat.
 
-## Code.ai Web Lab
-Open the `index.html` file and copy its entire contents into a blank HTML project. It is a single HTML file with module imports and remote CC0 GLB assets. It needs an online browser to load those models.
+## Combined gameplay
+- Wildlife tracking and harvesting with a rigged roe deer
+- A 42k-triangle CC0 motocross bike and long collapsing hex bridge
+- A tiny hidden micro-relic in a cluttered scrapyard
+- A generated research-facility maze with data chips and a stalker
+- Animated alien enemies and a large Tyrannosaurus Rift Titan
+- Outpost relays, rescue crew, ammo / med caches, sentry turret and armored vehicle
+- First-person mouse-look plus third-person view; WebSocket squad presence
 
 ## Controls
-WASD move/steer · mouse aim · left click fire · Q tracker · E interact · B bike · Shift boost/sprint · Space bike jump · V camera · R heal · Escape release mouse.
+WASD move/steer · mouse aim · left click fire · Q tracker pulse · E interact/loot/activate · B bike · Shift sprint/boost · Space jump bike · V camera · R heal · Escape releases mouse; click the game again to recapture.
+
+## Code.ai Web Lab
+Open `index.html`, use the Raw view, copy the full HTML document, and paste it into a blank HTML project. It uses CDN-loaded Three.js and remote CC0 GLB models, so the browser must be online.
 
 ## Render
 Root directory: `riftbreak-remastered`
 Build command: `npm install`
 Start command: `npm start`
-Runtime: Node
-The Node service also exposes the WebSocket endpoint at `/multiplayer`.
+Runtime: Node. The server also exposes a WebSocket endpoint at `/multiplayer`.
 
-## Asset credits
-The animated human, deer, alien, Tyrannosaurus, P90, buildings and nature models are from Quaternius CC0 packs, packaged as GLBs by CodePawl. The motocross bike is a CC0 asset from Tevy. See the project code for source URLs.
+## Model credits / licensing
+The astronaut, roe deer, European beech, dirt bike, military guard tower, tracked infantry vehicle and sentry turret are CC0 models from Tevy. The alien, T-Rex, P90 and supporting buildings / props are Quaternius CC0 GLBs packaged by CodePawl. All model URLs and licenses are included in the HTML project. These are stylized real game assets, not photorealistic AAA models.
